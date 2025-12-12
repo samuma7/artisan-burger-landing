@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Burger Exemplo - Hamburgueria artesanal com ingredientes selecionados e sabor marcante. Peça agora pelo WhatsApp!">
+    <title>Burger Exemplo | Hamburgueria Artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="imagens/logo.png" alt="Burger Exemplo Logo">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido" class="btn btn-primary header-cta" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Pedir no WhatsApp
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="imagens/burger-duplo.jpg" alt="Hambúrguer artesanal suculento">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title fade-in">Hambúrguer artesanal <span class="highlight">de verdade.</span></h1>
+            <p class="hero-subtitle fade-in delay-1">Ingredientes selecionados, sabor marcante e entrega rápida.</p>
+            <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido" class="btn btn-primary btn-lg fade-in delay-2" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Pedir pelo WhatsApp
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section class="section sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-image reveal-left">
+                    <img src="imagens/ambiente.png" alt="Ambiente acolhedor da Burger Exemplo">
+                    <div class="sobre-image-accent"></div>
+                </div>
+                <div class="sobre-content reveal-right">
+                    <span class="section-label">Conheça</span>
+                    <h2 class="section-title">Nossa História</h2>
+                    <p class="sobre-text">
+                        Nascemos da paixão por hambúrgueres feitos do jeito certo. Cada ingrediente é cuidadosamente selecionado, 
+                        desde o pão artesanal até a carne de primeira qualidade, moída diariamente na casa.
+                    </p>
+                    <p class="sobre-text">
+                        Na <strong>Burger Exemplo</strong>, acreditamos que um bom hambúrguer conta uma história de dedicação, 
+                        sabor autêntico e muito amor pela culinária. Venha fazer parte dessa experiência!
+                    </p>
+                    <div class="sobre-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Anos de Tradição</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">Clientes Felizes</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Ingredientes Frescos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section class="section cardapio" id="cardapio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Delícias</span>
+                <h2 class="section-title">Nosso Cardápio</h2>
+                <p class="section-subtitle">Escolha seu favorito e peça agora mesmo</p>
+            </div>
+            <div class="cardapio-grid">
+                <!-- Item 1 - Clássico -->
+                <div class="menu-card reveal-up">
+                    <div class="menu-card-image">
+                        <img src="imagens/burger-classico.jpg" alt="Burger Clássico">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Burger Clássico</h3>
+                        <p class="menu-card-desc">Pão brioche, blend 180g, queijo cheddar, alface americana, tomate e molho especial.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">R$ 28</span>
+                            <a href="https://wa.me/5511999999999?text=Olá! Quero pedir um Burger Clássico" class="btn btn-secondary btn-sm" target="_blank">Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 - Cheddar Bacon (Mais Pedido) -->
+                <div class="menu-card featured reveal-up delay-1">
+                    <div class="menu-card-badge">⭐ Mais Pedido</div>
+                    <div class="menu-card-image">
+                        <img src="imagens/burger-bacon.jpg" alt="Burger Cheddar Bacon">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Burger Cheddar Bacon</h3>
+                        <p class="menu-card-desc">Pão brioche, blend 180g, cheddar derretido cremoso, bacon crocante e cebola caramelizada.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">R$ 35</span>
+                            <a href="https://wa.me/5511999999999?text=Olá! Quero pedir um Burger Cheddar Bacon" class="btn btn-secondary btn-sm" target="_blank">Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 - Artesanal Duplo -->
+                <div class="menu-card reveal-up delay-2">
+                    <div class="menu-card-image">
+                        <img src="imagens/burger-duplo.jpg" alt="Burger Artesanal Duplo">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Burger Artesanal Duplo</h3>
+                        <p class="menu-card-desc">Pão brioche, 2x blend 180g, duplo cheddar, bacon, picles e molho da casa.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">R$ 42</span>
+                            <a href="https://wa.me/5511999999999?text=Olá! Quero pedir um Burger Artesanal Duplo" class="btn btn-secondary btn-sm" target="_blank">Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 - Batata Rústica -->
+                <div class="menu-card reveal-up">
+                    <div class="menu-card-image">
+                        <img src="imagens/batata.png" alt="Batata Rústica">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Batata Rústica</h3>
+                        <p class="menu-card-desc">Batatas rústicas crocantes temperadas com especiarias e acompanhadas de molho cheddar.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">R$ 18</span>
+                            <a href="https://wa.me/5511999999999?text=Olá! Quero pedir uma Batata Rústica" class="btn btn-secondary btn-sm" target="_blank">Pedir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 - Combo -->
+                <div class="menu-card combo reveal-up delay-1">
+                    <div class="menu-card-badge combo-badge">🔥 Combo</div>
+                    <div class="menu-card-image">
+                        <img src="imagens/burger-cheddar.jpg" alt="Combo Burger + Batata">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Combo Burger + Batata</h3>
+                        <p class="menu-card-desc">Seu burger favorito + batata rústica + refrigerante lata. O combo perfeito!</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">R$ 48</span>
+                            <a href="https://wa.me/5511999999999?text=Olá! Quero pedir um Combo Burger + Batata" class="btn btn-secondary btn-sm" target="_blank">Pedir</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section class="section galeria" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Momentos</span>
+                <h2 class="section-title">Nossa Galeria</h2>
+                <p class="section-subtitle">Conheça nossos hambúrgueres e ambiente</p>
+            </div>
+            <div class="galeria-grid">
+                <div class="galeria-item reveal-scale">
+                    <img src="imagens/burger-classico.jpg" alt="Burger Clássico">
+                </div>
+                <div class="galeria-item reveal-scale delay-1">
+                    <img src="imagens/burger-bacon.jpg" alt="Burger com Bacon">
+                </div>
+                <div class="galeria-item reveal-scale delay-2">
+                    <img src="imagens/ambiente.png" alt="Ambiente da hamburgueria">
+                </div>
+                <div class="galeria-item reveal-scale">
+                    <img src="imagens/burger-duplo.jpg" alt="Burger Duplo">
+                </div>
+                <div class="galeria-item reveal-scale delay-1">
+                    <img src="imagens/burger-cheddar.jpg" alt="Burger Cheddar">
+                </div>
+                <div class="galeria-item reveal-scale delay-2">
+                    <img src="imagens/batata.png" alt="Batata Rústica">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta" id="cta">
+        <div class="cta-bg"></div>
+        <div class="container cta-content">
+            <h2 class="cta-title reveal-up">Pronto para matar sua fome?</h2>
+            <p class="cta-text reveal-up delay-1">Peça agora e receba um hambúrguer feito com paixão.</p>
+            <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido" class="btn btn-primary btn-lg pulse reveal-up delay-2" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Chamar no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Contato / Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="imagens/logo.png" alt="Burger Exemplo" class="footer-logo">
+                    <p class="footer-tagline">Hambúrgueres artesanais feitos com paixão e ingredientes de primeira qualidade.</p>
+                </div>
+                <div class="footer-info">
+                    <h4>Contato</h4>
+                    <ul class="footer-list">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Rua dos Sabores, 123 - Centro
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            (11) 99999-9999
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Horário de Funcionamento</h4>
+                    <ul class="footer-list">
+                        <li>Terça a Sexta: 18h às 23h</li>
+                        <li>Sábado e Domingo: 12h às 23h</li>
+                        <li>Segunda: Fechado</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Burger Exemplo. Todos os direitos reservados.</p>
+                <p class="footer-credit">Site de demonstração desenvolvido por <strong>Samuel</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const nav = document.getElementById('nav');
+        const header = document.getElementById('header');
+
+        mobileToggle.addEventListener('click', () => {
+            mobileToggle.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileToggle.classList.remove('active');
+                nav.classList.remove('active');
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll reveal animation
+        const revealElements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-scale');
+
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const revealPoint = 150;
+                
+                if (elementTop < windowHeight - revealPoint) {
+                    element.classList.add('revealed');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
