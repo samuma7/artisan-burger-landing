@@ -77,22 +77,73 @@ img {
     height: auto;
     display: block;
     opacity: 0;
-    animation: imageReveal 0.8s ease forwards;
+    transform: translateY(40px);
+    animation: imageSlideUp 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
 
-@keyframes imageReveal {
+@keyframes imageSlideUp {
     0% {
         opacity: 0;
-        filter: blur(5px);
-        transform: scale(1.02);
+        transform: translateY(40px);
+        filter: blur(8px);
+    }
+
+    60% {
+        filter: blur(2px);
     }
 
     100% {
         opacity: 1;
+        transform: translateY(0);
         filter: blur(0);
-        transform: scale(1);
     }
 }
+
+/* Staggered image delays for sequential loading */
+.menu-card:nth-child(1) img {
+    animation-delay: 0.1s;
+}
+
+.menu-card:nth-child(2) img {
+    animation-delay: 0.2s;
+}
+
+.menu-card:nth-child(3) img {
+    animation-delay: 0.3s;
+}
+
+.menu-card:nth-child(4) img {
+    animation-delay: 0.4s;
+}
+
+.menu-card:nth-child(5) img {
+    animation-delay: 0.5s;
+}
+
+.galeria-item:nth-child(1) img {
+    animation-delay: 0.05s;
+}
+
+.galeria-item:nth-child(2) img {
+    animation-delay: 0.15s;
+}
+
+.galeria-item:nth-child(3) img {
+    animation-delay: 0.25s;
+}
+
+.galeria-item:nth-child(4) img {
+    animation-delay: 0.35s;
+}
+
+.galeria-item:nth-child(5) img {
+    animation-delay: 0.45s;
+}
+
+.galeria-item:nth-child(6) img {
+    animation-delay: 0.55s;
+}
+
 
 a {
     text-decoration: none;
@@ -121,7 +172,22 @@ ul {
     text-transform: uppercase;
     color: var(--color-primary);
     margin-bottom: var(--space-sm);
+    position: relative;
+    animation: labelGlow 3s ease-in-out infinite;
 }
+
+@keyframes labelGlow {
+
+    0%,
+    100% {
+        text-shadow: 0 0 10px rgba(201, 162, 39, 0.3);
+    }
+
+    50% {
+        text-shadow: 0 0 20px rgba(201, 162, 39, 0.6), 0 0 30px rgba(201, 162, 39, 0.3);
+    }
+}
+
 
 .section-title {
     font-family: var(--font-heading);
@@ -160,6 +226,27 @@ ul {
     transition: all var(--transition-base);
     text-transform: uppercase;
     letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Shine effect on hover */
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.3),
+            transparent);
+    transition: left 0.5s ease;
+}
+
+.btn:hover::before {
+    left: 100%;
 }
 
 .btn-primary {
@@ -169,13 +256,13 @@ ul {
 }
 
 .btn-primary:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-lg), 0 0 40px rgba(201, 162, 39, 0.5);
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: var(--shadow-lg), 0 0 50px rgba(201, 162, 39, 0.6);
     background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary));
 }
 
 .btn-primary:active {
-    transform: translateY(-1px);
+    transform: translateY(-1px) scale(0.98);
 }
 
 .btn-secondary {
@@ -187,7 +274,8 @@ ul {
 .btn-secondary:hover {
     background: var(--color-primary);
     color: var(--color-dark);
-    transform: translateY(-2px);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(201, 162, 39, 0.3);
 }
 
 .btn-lg {
@@ -199,6 +287,7 @@ ul {
     padding: 0.625rem 1.25rem;
     font-size: 0.875rem;
 }
+
 
 /* ===== Header ===== */
 .header {
@@ -550,24 +639,50 @@ ul {
     border-radius: var(--radius-lg);
     overflow: hidden;
     position: relative;
-    transition: all var(--transition-base);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     border: 1px solid rgba(255, 255, 255, 0.05);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: cardReveal 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes cardReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .menu-card:hover {
-    transform: translateY(-10px);
-    box-shadow: var(--shadow-lg);
-    border-color: rgba(201, 162, 39, 0.2);
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(201, 162, 39, 0.15);
+    border-color: rgba(201, 162, 39, 0.3);
 }
 
 .menu-card.featured {
     border: 2px solid var(--color-primary);
     box-shadow: var(--shadow-glow);
+    animation: cardReveal 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards, floatCard 4s ease-in-out infinite 1s;
+}
+
+@keyframes floatCard {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
 }
 
 .menu-card.featured:hover {
-    box-shadow: 0 0 50px rgba(201, 162, 39, 0.4);
+    box-shadow: 0 0 60px rgba(201, 162, 39, 0.5);
+    animation: none;
+    transform: translateY(-15px) scale(1.02);
 }
+
 
 .menu-card-badge {
     position: absolute;
@@ -666,6 +781,16 @@ ul {
     overflow: hidden;
     cursor: pointer;
     position: relative;
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+    animation: galeriaReveal 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes galeriaReveal {
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
 }
 
 .galeria-item::before {
@@ -676,27 +801,47 @@ ul {
     width: 100%;
     height: 100%;
     background: linear-gradient(to top,
-            rgba(13, 13, 13, 0.6) 0%,
-            transparent 50%);
+            rgba(13, 13, 13, 0.8) 0%,
+            rgba(201, 162, 39, 0.1) 50%,
+            transparent 100%);
     opacity: 0;
-    transition: var(--transition-base);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: 1;
+}
+
+.galeria-item::after {
+    content: '🔍';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    font-size: 2rem;
+    z-index: 2;
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .galeria-item:hover::before {
     opacity: 1;
 }
 
+.galeria-item:hover::after {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
 .galeria-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: var(--transition-slow);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .galeria-item:hover img {
-    transform: scale(1.1);
+    transform: scale(1.15) rotate(2deg);
+    filter: brightness(0.8);
 }
+
 
 /* ===== CTA Section ===== */
 .cta {
